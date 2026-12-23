@@ -3,7 +3,7 @@ layout: project
 title:  "Water Theremin"
 date:   2023-05-01
 realdate:   2025-08-01
-author: "Kuan-Ju Wu and Deren Guler"
+author: "Kuan-Ju Wu and Youyang Hu"
 categories:
 - art
 img: thumbnail_theremin.png
